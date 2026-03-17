@@ -1,0 +1,58 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: graphs.py (estavel)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/graphs.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0"
+      }
+    },
+    {
+      "name": "Python: graphs.py (LangChain interno)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/graphs.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false,
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0"
+      }
+    },
+    {
+      "name": "Python: graphs.py (com args)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/graphs.py",
+      "args": [],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false,
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0"
+      }
+    },
+    {
+      "name": "Python: nodes.py (LangChain)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/nodes.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false,
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0"
+      }
+    }
+  ]
+}
